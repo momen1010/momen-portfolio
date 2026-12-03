@@ -403,7 +403,7 @@ const MORE_WORK = [
     name: "Kawkab El Sa3ada",
     description:
       "A modern cafe website built around product presentation and customer ordering.",
-    stack: ["React", "Node.js", "MongoDB"],
+    stack: ["React", "Vite", "Firebase"],
     image: "/projects/happy.jpg",
     live: "https://kawkab-app.vercel.app/",
     repo: "https://github.com/momen1010/kawkab-app",
@@ -412,7 +412,7 @@ const MORE_WORK = [
     name: "Tokyo Restaurant",
     description:
       "A restaurant web application with menu and ordering functionality.",
-    stack: ["Next.js", "Firebase", "Tailwind"],
+    stack: ["React", "Vite", "Firebase"],
     image: "/projects/tokyo.jpg",
     live: "https://tokyo-restaurant-eight.vercel.app/",
     repo: "https://github.com/momen1010/tokyo-restaurant",
