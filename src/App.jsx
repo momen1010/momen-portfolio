@@ -413,7 +413,7 @@ const MORE_WORK = [
     description:
       "A restaurant web application with menu and ordering functionality.",
     stack: ["React", "Vite", "Firebase"],
-    image: "/projects/tokyo.jpg",
+    image: "https://tokyo-restaurant-eight.vercel.app/images/menu/crepe-shawarma.webp",
     live: "https://tokyo-restaurant-eight.vercel.app/",
     repo: "https://github.com/momen1010/tokyo-restaurant",
   },
